@@ -8,7 +8,7 @@ using System.Web.UI.WebControls;
 
 namespace Projeto1
 {
-    public partial class M : System.Web.UI.Page
+    public partial class M : PaginaRestrita
     {
         static bool testatv = true;
         protected void Page_Load(object sender, EventArgs e)
@@ -136,8 +136,7 @@ namespace Projeto1
 
         protected void logoff_Click1(object sender, EventArgs e)
         {
-            BancoDeDados.LoginADM = "";
-            BancoDeDados.SenhaADM = "";
+            Session.Abandon();
             Response.Redirect("Home.aspx");
         }
     }

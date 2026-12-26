@@ -7,8 +7,8 @@ namespace Projeto1
     public static class BancoDeDados
     {
 
-        public static string LoginADM = "ADM";
-        public static string SenhaADM = "ADM";
+        public const string LoginADM = "ADM";
+        public const string SenhaADM = "ADM";
         public static string NewLetterS = "";
         public static bool LetterN = false;
         public static string Nome;

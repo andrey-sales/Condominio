@@ -169,6 +169,7 @@
     <Compile Include="NServicos.aspx.designer.cs">
       <DependentUpon>NServicos.aspx</DependentUpon>
     </Compile>
+    <Compile Include="PaginaRestrita.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Queixas.aspx.cs">
       <DependentUpon>Queixas.aspx</DependentUpon>

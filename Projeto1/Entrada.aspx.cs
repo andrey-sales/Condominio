@@ -7,7 +7,7 @@ using System.Web.UI.WebControls;
 
 namespace Projeto1
 {
-    public partial class Entrada : System.Web.UI.Page
+    public partial class Entrada : PaginaRestrita
     {
         static List<String> lista1, lista2;
         int contador1, contador2;
@@ -140,8 +140,7 @@ namespace Projeto1
 
         protected void logoff_Click1(object sender, EventArgs e)
         {
-            BancoDeDados.LoginADM = "";
-            BancoDeDados.SenhaADM = "";
+            Session.Abandon();
             Response.Redirect("Home.aspx");
         }
 

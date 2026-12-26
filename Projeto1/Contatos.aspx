@@ -30,7 +30,7 @@
                 </div>
                 <div class="campo">
                     <asp:Label ID="lb2" runat="server" AssociatedControlID="Senha" Text="Senha:"></asp:Label>
-                    <asp:TextBox ID="Senha" runat="server"></asp:TextBox>
+                    <asp:TextBox ID="Senha" runat="server" TextMode="Password"></asp:TextBox>
                 </div>
                 <asp:Button ID="btEnter" runat="server" CssClass="botao" Text="Entrar" OnClick="btEnter_Click" />
                 <asp:Label ID="lbMs" runat="server" Text="Nome de Usuário ou Senha Incorretos"></asp:Label>

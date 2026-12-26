@@ -9,7 +9,7 @@ using System.Web.UI.WebControls;
 namespace Projeto1
 {
     
-    public partial class Q : System.Web.UI.Page
+    public partial class Q : PaginaRestrita
     {
         int ValorY;
         bool ex;
@@ -165,8 +165,7 @@ namespace Projeto1
 
         protected void logoff_Click1(object sender, EventArgs e)
         {
-            BancoDeDados.LoginADM = "";
-            BancoDeDados.SenhaADM = "";
+            Session.Abandon();
             Response.Redirect("Home.aspx");
         }
     }

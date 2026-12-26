@@ -58,6 +58,7 @@ namespace Projeto1
         {
             if (BancoDeDados.Logar(Login.Text, Senha.Text))
             {
+                PaginaRestrita.Entrar(Session);
                 Response.Redirect("Home2.aspx");
             }
             else
