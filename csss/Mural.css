@@ -1,0 +1,95 @@
+﻿.avisos {
+    display: grid;
+    grid-auto-columns: minmax(200px, 340px);
+    gap: 10px 24px;
+    overflow-x: auto;
+}
+
+#pn1, #pn2 {
+    display: contents;
+}
+
+.avisos span {
+    position: static !important;
+    width: auto !important;
+    height: auto !important;
+}
+
+#pn1 span {
+    grid-row: 1;
+    min-height: 170px;
+    padding: 20px;
+    border-top: 6px solid #8b949b;
+    border-radius: 4px;
+    background-color: #ffffff !important;
+    color: #171b1f !important;
+}
+
+#pn1 span::before {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+#pn1 span[style*="background-color:blue" i] {
+    border-top-color: #2f6fd0;
+}
+
+#pn1 span[style*="background-color:blue" i]::before {
+    content: "Reunião";
+    color: #2459a9;
+}
+
+#pn1 span[style*="background-color:yellow" i] {
+    border-top-color: #d9a514;
+}
+
+#pn1 span[style*="background-color:yellow" i]::before {
+    content: "Atas";
+    color: #7d5c00;
+}
+
+#pn1 span[style*="background-color:darkgreen" i] {
+    border-top-color: #1d6b57;
+}
+
+#pn1 span[style*="background-color:darkgreen" i]::before {
+    content: "Anúncio";
+    color: #1d6b57;
+}
+
+#pn2 span {
+    grid-row: 2;
+    font-size: 14px;
+}
+
+@media (max-width: 700px) {
+    .avisos {
+        grid-template-columns: 1fr;
+    }
+
+    #pn1 span, #pn2 span {
+        grid-row: auto;
+        order: 9;
+    }
+
+    #pn1 span {
+        min-height: 0;
+    }
+
+    #pn2 span {
+        margin-bottom: 14px;
+    }
+
+    #pn1 span:nth-child(1), #pn2 span:nth-child(1) {
+        order: 1;
+    }
+
+    #pn1 span:nth-child(2), #pn2 span:nth-child(2) {
+        order: 2;
+    }
+
+    #pn1 span:nth-child(3), #pn2 span:nth-child(3) {
+        order: 3;
+    }
+}

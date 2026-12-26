@@ -1,60 +1,121 @@
-﻿#clda{
-    position:absolute;
-    top: 236px;
-    left: 701px;
-    width: 226px;
+﻿.portaria {
+    display: grid;
+    grid-template-columns: 1fr 340px;
+    align-items: start;
+    gap: 48px;
 }
-#dp12 {
-    position: absolute;
-    top: 446px;
-    left: 702px;
-    right: 176px;
-    width:91px;
+
+.titulos, #pn122 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px 24px;
 }
-#dp13 
-{
-    position: absolute;
-    top: 444px;
-    left: 822px;
-    width: 91px;
-    height: 28px;
+
+.titulos {
+    margin-bottom: 18px;
 }
-#txtNoome 
-{
-    position: absolute;
-    top: 489px;
-    left: 700px;
-    width: 226px;
+
+#pn122 span {
+    position: static !important;
+    width: auto !important;
+    height: auto !important;
+    min-height: 80px;
+    padding: 12px 14px;
+    border-left: 5px solid #d9a514;
+    border-radius: 4px;
+    background-color: #ffffff !important;
+    color: #171b1f;
+    font-size: 15px;
+    overflow-wrap: anywhere;
+    grid-column: 1;
 }
-#registrar 
-{
-    position: absolute;
-    top: 531px;
-    left: 750px;
-    width: 126px;
+
+#pn122 span[style*="left:240px" i] {
+    border-left-color: #1d6b57;
+    grid-column: 2;
 }
-#lbNomeConv {
-    position: absolute;
-    top: 490px;
-    left: 560px;
-    width: 126px;
-    text-align:right;
+
+#pn122 span[style*="top:300px" i] {
+    grid-row: 1;
 }
-#lbSair {
-    position: absolute;
-    top: 241px;
-    left: 274px;
-    width: 126px;
-    font-size: 24px;
-    text-align: center;
+
+#pn122 span[style*="top:400px" i] {
+    grid-row: 2;
 }
-#lbEntrar {
-    position: absolute;
-    top: 240px;
-    left: 31px;
-    width: 168px;
-    height: 24px;
-    font-size: 24px;
-    text-align:center;
-    right: 770px;
+
+#pn122 span[style*="top:500px" i] {
+    grid-row: 3;
+}
+
+.registro {
+    display: grid;
+    gap: 16px;
+    padding: 24px;
+}
+
+.opcoes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+#clda {
+    width: 100%;
+    border: 0 !important;
+    color: #171b1f;
+    font-size: 14px;
+}
+
+#clda table {
+    width: 100%;
+    color: #171b1f;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+#clda th {
+    padding: 6px 0;
+    color: #59636a;
+    font-weight: 600;
+}
+
+#clda td {
+    height: 32px;
+}
+
+#clda td[style*="silver" i] {
+    border-radius: 4px;
+    background-color: #dfe9e5 !important;
+}
+
+#clda a {
+    display: block;
+    border-radius: 4px;
+    line-height: 32px;
+    text-decoration: none;
+}
+
+#clda a:hover {
+    background-color: #dfe9e5;
+}
+
+@media (max-width: 960px) {
+    .portaria {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .registro {
+        max-width: 420px;
+    }
+}
+
+@media (max-width: 700px) {
+    .titulos, #pn122 {
+        gap: 12px;
+    }
+
+    .titulos h2 {
+        font-size: 21px;
+    }
 }

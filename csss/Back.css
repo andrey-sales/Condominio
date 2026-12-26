@@ -1,29 +1,121 @@
-﻿#fundo 
-{
-    background-color: black;
-    width: 100%;
-    height: 400px;
-    background-attachment:initial;
-    background-image: url('../Imagem/Back.jpg');
-    background-repeat: no-repeat;
-    background-position:center;
-    background-size:cover;
+﻿*, *::before, *::after {
+    box-sizing: border-box;
 }
 
-#Logo 
-{
-    background-color: white;
-    width: 220px;
-    height: 100px;
-    background-image: url('../Imagem/Logo.jpg');
-    background-repeat: no-repeat;
-    background-size: contain;
-    background-position: center;
-}
-#Complemento 
-{
-    background-color: gray;
-    width: 100%;
-    height: 150px;
+body {
+    margin: 0;
+    background-color: #ffffff;
+    color: #a3271b;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 44px;
+    text-align: center;
 }
 
+#form1 {
+    color: #171b1f;
+    font-weight: 400;
+    line-height: 1.55;
+    text-align: left;
+}
+
+h1, h2, p, ul {
+    margin: 0;
+    padding: 0;
+}
+
+ul {
+    list-style: none;
+}
+
+h1, h2 {
+    font-family: "Bodoni MT", Didot, "Times New Roman", serif;
+    font-weight: 700;
+    line-height: 1.15;
+}
+
+h1 {
+    font-size: 44px;
+    margin-bottom: 28px;
+}
+
+h2 {
+    font-size: 26px;
+}
+
+input, select {
+    font-family: inherit;
+    font-size: 15px;
+}
+
+input[type="text"], input[type="date"], input[type="password"], select {
+    width: 100%;
+    height: 40px;
+    padding: 0 12px;
+    border: 1px solid #8b949b;
+    border-radius: 4px;
+    background-color: #ffffff;
+    color: #171b1f;
+}
+
+input:focus-visible, select:focus-visible, a:focus-visible {
+    outline: 3px solid #5fb59c;
+    outline-offset: 2px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.botao {
+    height: 40px;
+    padding: 0 22px;
+    border: 1px solid #1d6b57;
+    border-radius: 4px;
+    background-color: #1d6b57;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.botao:hover {
+    border-color: #14503f;
+    background-color: #14503f;
+}
+
+.botao.claro {
+    border-color: #ffffff;
+    background-color: #ffffff;
+    color: #171b1f;
+}
+
+.botao.claro:hover {
+    background-color: #dfe9e5;
+}
+
+.botao:disabled {
+    opacity: .55;
+    cursor: not-allowed;
+}
+
+.quadro {
+    padding: 32px;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: #171b1f;
+}
+
+@media (max-width: 700px) {
+    h1 {
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+
+    .quadro {
+        padding: 20px;
+    }
+}

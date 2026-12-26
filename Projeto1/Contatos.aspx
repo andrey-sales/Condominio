@@ -2,59 +2,79 @@
 
 <!DOCTYPE html>
 
-<html xmlns="http://www.w3.org/1999/xhtml">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-br">
 <head runat="server">
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
-    <title></title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Contato | A.J. Gestão de Condomínios</title>
+    <link href="csss/Back.css" rel="stylesheet" />
+    <link href="csss/back2.css" rel="stylesheet" />
+    <link href="csss/SemLog.css" rel="stylesheet" />
+    <link href="csss/Contato.css" rel="stylesheet" />
 </head>
 <body>
     <form id="form1" runat="server">
-        <div id="Logo"></div>
-        <div id="FACE"></div>
-        <div id="GMAIL"></div>
-        <div id="TWITTER"></div>
-        <div id="WHATS"></div>
-        <div id="imC"></div>
-        <div id="imD"></div>
-        <div id="imE"></div>
-        <div id="imF"></div>
-        <div id="imG"></div>
-        <div id="imH"></div>
-        <asp:TextBox ID="Login" runat="server"></asp:TextBox>
-        <asp:TextBox ID="Senha" runat="server"></asp:TextBox>
-        <asp:Label ID="lb1" runat="server" Text="Login:"></asp:Label>
-        <asp:Label ID="lb2" runat="server" Text="Senha:"></asp:Label>
-        <asp:Button ID="btEnter" runat="server" Font-Names="Bahnschrift Light" Text="Entrar" OnClick="btEnter_Click" />
-        <link href="csss/SemLog.css" rel="stylesheet" />
-        <link href="csss/back2.css" rel="stylesheet" />
-        <link href="csss/Back.css" rel="stylesheet" />
-        <p>
-                &nbsp;</p>
-        <asp:Button ID="BtHome" runat="server" Text="Home" Width="120px" Height="35px" OnClick="BtHome_Click" BackColor="White" />
-        <asp:Label ID="llA" runat="server" ForeColor="White" Text="contato@ajcondominios.com.br"></asp:Label>
-        <asp:Label ID="llB" runat="server" ForeColor="White" Text="facebook.com/AJCondominios"></asp:Label>
-        <asp:Label ID="llC" runat="server" ForeColor="White" Text="twitter.com/AJCondominios"></asp:Label>
-        <asp:Label ID="llD" runat="server" ForeColor="White" Text="(41)9999-9999"></asp:Label>
-        <asp:Label ID="llE" runat="server" ForeColor="White" Text="(41)3232-3232"></asp:Label>
-        <asp:Label ID="llF" runat="server" Font-Names="Cambria Math" ForeColor="White" Text="R.Lorem Ipsum, s/n,Prado Velho,Curitiba-Paraná"></asp:Label>
-        <asp:Label ID="lbtt" runat="server" Text="Deseja nos Contactar ?" ForeColor="White"></asp:Label>
-        <asp:Label ID="lbMs" runat="server" ForeColor="#FF6600" Text="Nome de Usuário ou Senha Incorretos"></asp:Label>
-        <asp:Image ID="ImMaps" runat="server" />
-        <asp:Image ID="ImTel" runat="server" />
-        <asp:Label ID="lbEn" runat="server" Font-Names="Bahnschrift Condensed" Text="Entrar no Sistema" ValidateRequestMode="Disabled"></asp:Label>
-        <asp:Label ID="lbNu" runat="server" ForeColor="White" Text="(41)3232-3232"></asp:Label>
-        <asp:Label ID="lbEnd" runat="server" Font-Bold="True" ForeColor="White" Text="R.Lorem Ipsum, s/n,Prado Velho,Curitiba-Paraná"></asp:Label>
-        <asp:TextBox ID="txtLetter" runat="server"></asp:TextBox>
-        <asp:Button ID="btOK" runat="server" BackColor="#99CCFF" Font-Bold="True" ForeColor="White" Text="ok" OnClick="btOK_Click" />
-        <asp:Label ID="lbsubL" runat="server" ForeColor="White" Text="Receba novidades no seu e-mail:"></asp:Label>
-        <asp:Label ID="lbNew" runat="server" Font-Names="Bahnschrift" ForeColor="White" Text="NewsLetter"></asp:Label>
-        <asp:Label ID="lbD" runat="server" Font-Bold="True" ForeColor="White" Text="2019 © A.J. Gestão de Condomínios. Todos os Direitos Reservados."></asp:Label>
-        <asp:Button ID="BtSobre" runat="server" Text="Sobre Nós" Width="120px" Height="35px" OnClick="BtSobre_Click" BackColor="White" />
-        <asp:Button ID="btServicos" runat="server" Text="Nossos Serviços" Width="120px" Height="35px" OnClick="BtServicos_Click" BackColor="White" />
-        <asp:Button ID="BtContato" runat="server" Text="Contato" Width="120px" Height="35px" OnClick="BtContato_Click" BackColor="White" />
-        <link href="csss/Contato.css" rel="stylesheet" />
-        <div id="fundo"></div>
-        <div id="Complemento"></div>
+        <div class="topo">
+            <div id="Logo"></div>
+            <div class="redes">
+                <div id="FACE"></div>
+                <div id="GMAIL"></div>
+                <div id="TWITTER"></div>
+                <div id="WHATS"></div>
+            </div>
+            <div class="acesso">
+                <asp:Label ID="lbEn" runat="server" Text="Entrar no Sistema" ValidateRequestMode="Disabled"></asp:Label>
+                <div class="campo">
+                    <asp:Label ID="lb1" runat="server" AssociatedControlID="Login" Text="Login:"></asp:Label>
+                    <asp:TextBox ID="Login" runat="server"></asp:TextBox>
+                </div>
+                <div class="campo">
+                    <asp:Label ID="lb2" runat="server" AssociatedControlID="Senha" Text="Senha:"></asp:Label>
+                    <asp:TextBox ID="Senha" runat="server"></asp:TextBox>
+                </div>
+                <asp:Button ID="btEnter" runat="server" CssClass="botao" Text="Entrar" OnClick="btEnter_Click" />
+                <asp:Label ID="lbMs" runat="server" Text="Nome de Usuário ou Senha Incorretos"></asp:Label>
+            </div>
+        </div>
+        <div class="menu">
+            <asp:Button ID="BtHome" runat="server" Text="Home" OnClick="BtHome_Click" />
+            <asp:Button ID="BtSobre" runat="server" Text="Sobre Nós" OnClick="BtSobre_Click" />
+            <asp:Button ID="btServicos" runat="server" Text="Nossos Serviços" OnClick="BtServicos_Click" />
+            <asp:Button ID="BtContato" runat="server" CssClass="atual" Text="Contato" OnClick="BtContato_Click" />
+        </div>
+        <div id="fundo">
+            <div class="conteudo">
+                <h1><asp:Label ID="lbtt" runat="server" Text="Deseja nos Contactar ?"></asp:Label></h1>
+                <div class="contato">
+                    <ul>
+                        <li><div id="imC"></div><asp:Label ID="llA" runat="server" Text="contato@ajcondominios.com.br"></asp:Label></li>
+                        <li><div id="imD"></div><asp:Label ID="llB" runat="server" Text="facebook.com/AJCondominios"></asp:Label></li>
+                        <li><div id="imE"></div><asp:Label ID="llC" runat="server" Text="twitter.com/AJCondominios"></asp:Label></li>
+                        <li><div id="imF"></div><asp:Label ID="llD" runat="server" Text="(41)9999-9999"></asp:Label></li>
+                        <li><div id="imG"></div><asp:Label ID="llE" runat="server" Text="(41)3232-3232"></asp:Label></li>
+                    </ul>
+                    <div class="endereco">
+                        <div id="imH"></div>
+                        <asp:Label ID="llF" runat="server" Text="R.Lorem Ipsum, s/n,Prado Velho,Curitiba-Paraná"></asp:Label>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="Complemento">
+            <div class="novidades">
+                <h2><asp:Label ID="lbNew" runat="server" Text="NewsLetter"></asp:Label></h2>
+                <asp:Label ID="lbsubL" runat="server" AssociatedControlID="txtLetter" Text="Receba novidades no seu e-mail:"></asp:Label>
+                <div class="envio">
+                    <asp:TextBox ID="txtLetter" runat="server"></asp:TextBox>
+                    <asp:Button ID="btOK" runat="server" CssClass="botao" Text="ok" OnClick="btOK_Click" />
+                </div>
+            </div>
+            <div class="localizacao">
+                <div><asp:Image ID="ImTel" runat="server" ImageUrl="Imagem/fone.png" AlternateText="Telefone" /><asp:Label ID="lbNu" runat="server" Text="(41)3232-3232"></asp:Label></div>
+                <div><asp:Image ID="ImMaps" runat="server" ImageUrl="Imagem/maps.png" AlternateText="Mapa" /><asp:Label ID="lbEnd" runat="server" Text="R.Lorem Ipsum, s/n,Prado Velho,Curitiba-Paraná"></asp:Label></div>
+            </div>
+            <p class="direitos"><asp:Label ID="lbD" runat="server" Text="2019 © A.J. Gestão de Condomínios. Todos os Direitos Reservados."></asp:Label></p>
+        </div>
     </form>
 </body>
 </html>

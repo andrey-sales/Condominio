@@ -1,124 +1,66 @@
-﻿#lbtt {
-    position: absolute;
-    top: 235px;
-    left: 35px;
-    width: 486px;
-    height: 55px;
-    text-align: center;
-    font-size: 48px;
+﻿.contato {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
 }
-#imC {
-    position: absolute;
-    background-image: url('../Imagem/gmail.png');
-    background-attachment: initial;
-    background-size: cover;
-    width: 40px;
-    height: 40px;
-    top: 330px;
-    left: 65px;
+
+.contato li {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 10px 0;
+    font-size: 18px;
+    overflow-wrap: anywhere;
 }
-#imD {
-    position: absolute;
-    background-image: url('../Imagem/face.png');
-    background-attachment: initial;
-    background-size: cover;
-    width: 40px;
-    height: 40px;
-    top: 380px;
-    left: 66px;
-}
-#imE {
-    position: absolute;
-    background-image: url('../Imagem/twitter.png');
-    background-attachment: initial;
-    background-size: cover;
-    width: 40px;
-    height: 40px;
-    top: 430px;
-    left: 65px;
-}
-#imF {
-    position: absolute;
-    background-image: url('../Imagem/WhatsApp.png');
-    background-attachment: initial;
-    background-size: cover;
-    width: 40px;
-    height: 40px;
-    top: 480px;
-    left: 65px;
-}
-#imG {
-    position: absolute;
-    background-image: url('../Imagem/fone.png');
-    background-color:white;
-    background-attachment: initial;
-    background-size: cover;
-    width: 40px;
-    height: 40px;
-    top: 530px;
-    left: 65px;
-}
-#imH {
-    position: absolute;
-    background-image: url('../Imagem/maps.png');
-    background-attachment: initial;
-    background-size:contain;
+
+.contato li div {
+    flex: none;
+    width: 36px;
+    height: 36px;
+    border-radius: 6px;
+    background-position: center;
     background-repeat: no-repeat;
-    width: 135px;
-    height: 111px;
-    top: 419px;
-    left: 672px;
-}
-#llA {
-    position: absolute;
-    font-size:20px;
-    width: 263px;
-    height: 19px;
-    top: 344px;
-    left: 132px;
+    background-size: contain;
 }
 
-#llB {
-    position: absolute;
-    font-size: 20px;
-    width: 263px;
-    height: 19px;
-    top: 398px;
-    left: 131px;
+#imC {
+    background-image: url('../Imagem/gmail.png');
 }
 
-#llC {
-    position: absolute;
-    font-size: 20px;
-    width: 263px;
-    height: 19px;
-    top: 451px;
-    left: 132px;
+#imD {
+    background-image: url('../Imagem/face.png');
 }
 
-#llD {
-    position: absolute;
-    font-size: 20px;
-    width: 263px;
-    height: 19px;
-    top: 496px;
-    left: 126px;
+#imE {
+    background-image: url('../Imagem/twitter.png');
 }
 
-#llE {
-    position: absolute;
-    font-size: 20px;
-    width: 263px;
-    height: 19px;
-    top: 545px;
-    left: 126px;
+#imF {
+    background-image: url('../Imagem/WhatsApp.png');
 }
 
-#llF {
-    position: absolute;
-    font-size: 15px;
-    width: 340px;
-    height: 19px;
-    top: 562px;
-    left: 548px;
+#imG {
+    background-color: #ffffff;
+    background-image: url('../Imagem/fone.png');
+}
+
+.endereco {
+    display: grid;
+    justify-items: center;
+    gap: 16px;
+    text-align: center;
+}
+
+#imH {
+    width: 130px;
+    height: 130px;
+    background: url('../Imagem/maps.png') no-repeat center;
+    background-size: contain;
+}
+
+@media (max-width: 700px) {
+    .contato {
+        grid-template-columns: 1fr;
+    }
 }

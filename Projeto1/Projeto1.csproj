@@ -94,6 +94,7 @@
     <Content Include="csss\back2.css" />
     <Content Include="csss\cdcss.css" />
     <Content Include="csss\lista.css" />
+    <Content Include="csss\Mural.css" />
     <Content Include="csss\Personc.css" />
     <Content Include="csss\Servs.css" />
     <Content Include="Entrada.aspx" />

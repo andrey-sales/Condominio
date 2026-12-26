@@ -1,43 +1,36 @@
-﻿#Login{
-    position:absolute;
-    top: 55px;
-    left: 1130px;
-}
-#Senha {
-    position: absolute;
-    top: 105px;
-    left: 1130px;
+﻿.acesso {
+    display: grid;
+    grid-template-columns: 150px 150px auto;
+    align-items: end;
+    gap: 6px 10px;
 }
 
-#btEnter {
-    position: absolute;
-    font-size: 20px;
-    top: 149px;
-    left: 1179px;
-    height: 31px;
-    width: 82px;
+#lbEn, #lbMs {
+    grid-column: 1 / -1;
 }
 
-#lb1 {
-    position: absolute;
-    font-size: 20px;
-    top: 55px;
-    left: 1068px;
-    height: 20px;
+#lbEn {
+    font-weight: 600;
 }
 
-#lb2 {
-    position: absolute;
-    font-size: 20px;
-    top: 105px;
-    left: 1067px;
-    height: 20px;
-}
 #lbMs {
-    position: absolute;
-    font-size: 10px;
-    top: 127px;
-    left: 1147px;
-    height: 20px;
-    width: 161px;
+    color: #a3271b;
+    font-size: 14px;
+}
+
+.acesso .campo label {
+    margin-bottom: 2px;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.acesso input {
+    height: 36px;
+}
+
+@media (max-width: 700px) {
+    .acesso {
+        grid-template-columns: 1fr 1fr;
+        width: 100%;
+    }
 }

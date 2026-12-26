@@ -1,59 +1,53 @@
-﻿#lo1 {
-    color: white;
-    font-size: 48px;
-    position: absolute;
-    top: 238px;
-    left: 83px;
-    width: 37%;
-    height: 63px;
-}
-#lo2 
-{
-    color: white;
-    font-size: 20px;
-    position: absolute;
-    top: 305px;
-    left: 82px;
-    width: 22%;
-    height: 77px;
-}
-#lo3 {
-    color: white;
-    font-size: 30px;
-    position: absolute;
-    top: 222px;
-    left: 849px;
-    width: 37%;
-    height: 63px;
-}
-#lo4 {
-    color: white;
-    font-size: 30px;
-    position: absolute;
-    top: 412px;
-    left: 854px;
-    width: 37%;
-    height: 63px;
-}
-#FOTO1 {
-    position: absolute;
-    background-image: url('../Imagem/person3.jpeg');
-    background-attachment: initial;
-    background-size: cover;
-    width: 137px;
-    height: 169px;
-    top: 220px;
-    left: 693px;
-    bottom: 157px;
-}
-#FOTO2 {
-    position: absolute;
-    background-image: url('../Imagem/person2.jpeg');
-    background-attachment: initial;
-    background-size: cover;
-    height: 163px;
-    top: 411px;
-    left: 688px;
-    width: 143px;
+﻿.sobre {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 52px;
 }
 
+.sobre .texto p {
+    max-width: 440px;
+    font-size: 18px;
+}
+
+.pessoas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.pessoa {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.pessoa div {
+    height: 280px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    background-position: center top;
+    background-size: cover;
+}
+
+#FOTO1 {
+    background-image: url('../Imagem/person3.jpeg');
+}
+
+#FOTO2 {
+    background-image: url('../Imagem/person2.jpeg');
+}
+
+@media (max-width: 700px) {
+    .sobre {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .pessoas {
+        gap: 14px;
+    }
+
+    .pessoa div {
+        height: 200px;
+    }
+}

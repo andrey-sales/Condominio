@@ -1,18 +1,27 @@
-﻿#lb0 
-{
-    position:absolute;
-    top: 225px;
-    left: 362px;
-    width: 425px;
-    height: 46px;
-    font-size:54px;
-    text-align:center;
+﻿.rolagem {
+    padding: 0;
+    overflow-x: auto;
 }
 
-#ttb
-{
-    position:absolute;
-    top: 331px;
-    left: 106px;
-    width: 1007px;
+#ttb {
+    width: 100%;
+    min-width: 820px;
+    border-collapse: collapse;
+    color: #171b1f;
+    font-size: 15px;
+}
+
+#ttb td {
+    height: 46px !important;
+    padding: 8px 18px;
+    border-bottom: 1px solid #dde2e5;
+}
+
+#ttb tr:first-child td {
+    background-color: #dfe9e5;
+    font-weight: 600;
+}
+
+#ttb tr:last-child td {
+    border-bottom: 0;
 }
