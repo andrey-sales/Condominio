@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+
+<html data-pagina="Cadastro" xmlns="http://www.w3.org/1999/xhtml" lang="pt-br">
+<head><meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>
+	Cadastro | A.J. Gestão de Condomínios
+</title><link href="csss/Back.css" rel="stylesheet" /><link href="csss/back2.css" rel="stylesheet" /><link href="csss/cdcss.css" rel="stylesheet" />    <link href="demo.css" rel="stylesheet" />
+</head>
+<body>
+    <form id="form1">
+        <p class="demo">Demonstração no navegador. Nada é enviado: os dados ficam só nesta aba.</p>
+<div class="topo">
+            <div id="Logo"></div>
+            <div class="redes">
+                <div id="FACE"></div>
+                <div id="GMAIL"></div>
+                <div id="TWITTER"></div>
+                <div id="WHATS"></div>
+            </div>
+        </div>
+        <div class="menu">
+            <input type="submit" name="BtHome" value="Home" id="BtHome" />
+            <input type="submit" name="BtCadastro" value="Cadastro" id="BtCadastro" disabled="disabled" class="aspNetDisabled atual" style="color:Gray;" />
+            <input type="submit" name="BtPainel" value="Painel de Avisos" id="BtPainel" />
+            <input type="submit" name="BtMural" value="Mural de Queixas" id="BtMural" />
+            <input type="submit" name="BtEntrada" value="Registro de Entrada e Saída" id="BtEntrada" />
+            <input type="submit" name="BtConta" value="Contas e Recibos" id="BtConta" disabled="disabled" class="aspNetDisabled" />
+            <input type="submit" name="BtLista" value="Lista de Cadastros" id="BtLista" />
+            <input type="submit" name="logoff" value="Logoff" id="logoff" />
+        </div>
+        <div id="fundo">
+            <div class="conteudo">
+                <h1><span id="Label1">Cadastro</span></h1>
+                <div class="quadro formulario">
+                    <div class="campo">
+                        <label for="txtNome" id="Label2">Nome:</label>
+                        <input name="txtNome" type="text" id="txtNome" />
+                    </div>
+                    <div class="campo">
+                        <label for="txtData" id="Label3">Data de Nascimento :</label>
+                        <input name="txtData" type="date" id="txtData" />
+                    </div>
+                    <div class="campo">
+                        <label for="dp1" id="Label4">Sexo:</label>
+                        <select name="dp1" id="dp1">
+	<option value="Masculino">Masculino</option>
+	<option value="Feminino">Feminino</option>
+
+</select>
+                    </div>
+                    <div class="campo">
+                        <label for="txtCPF" id="Label5">CPF:</label>
+                        <input name="txtCPF" type="text" id="txtCPF" />
+                    </div>
+                    <div class="campo">
+                        <label for="dp2" id="Label6">Tipo:</label>
+                        <select name="dp2" id="dp2">
+	<option value="Morador">Morador</option>
+	<option value="Funcionario">Funcionario</option>
+	<option value="Sindico">Sindico</option>
+
+</select>
+                    </div>
+                    <div class="campo">
+                        <label for="txtAp" id="Label7">Apartamento:</label>
+                        <input name="txtAp" type="text" id="txtAp" />
+                    </div>
+                    <div class="acoes">
+                        <input type="submit" name="BtCd" value="Cadastrar" id="BtCd" class="botao" />
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="Complemento">
+            <div class="novidades">
+                <h2><span id="lbNew">NewsLetter</span></h2>
+                <label for="txtLetter" id="lbsubL">Receba novidades no seu e-mail:</label>
+                <div class="envio">
+                    <input name="txtLetter" type="text" id="txtLetter" />
+                    <input type="submit" name="btOK" value="ok" id="btOK" class="botao" />
+                </div>
+            </div>
+            <div class="localizacao">
+                <div><img id="ImTel" src="Imagem/fone.png" alt="Telefone" /><span id="lbNu">(41)3232-3232</span></div>
+                <div><img id="ImMaps" src="Imagem/maps.png" alt="Mapa" /><span id="lbEnd">R.Lorem Ipsum, s/n,Prado Velho,Curitiba-Paraná</span></div>
+            </div>
+            <p class="direitos"><span id="lbD">2019 © A.J. Gestão de Condomínios. Todos os Direitos Reservados.</span></p>
+        </div>
+    </form>
+    <script src="demo.js"></script>
+</body>
+</html>

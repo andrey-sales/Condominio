@@ -1,0 +1,16 @@
+﻿.formulario {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 24px;
+    max-width: 780px;
+}
+
+.formulario .acoes {
+    grid-column: 1 / -1;
+}
+
+@media (max-width: 700px) {
+    .formulario {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,180 @@
+﻿.topo {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px 40px;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 16px 24px;
+}
+
+#Logo {
+    width: 220px;
+    height: 86px;
+    margin-right: auto;
+    background: url('../Imagem/Logo.jpg') no-repeat left center;
+    background-size: contain;
+}
+
+.redes {
+    display: flex;
+    gap: 12px;
+}
+
+.redes div {
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+#FACE {
+    background-image: url('../Imagem/face.png');
+}
+
+#GMAIL {
+    background-image: url('../Imagem/gmail.png');
+}
+
+#TWITTER {
+    background-image: url('../Imagem/twitter.png');
+}
+
+#WHATS {
+    background-image: url('../Imagem/WhatsApp.png');
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 4px;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 12px;
+}
+
+.menu input {
+    height: 46px;
+    padding: 0 12px;
+    border: 0;
+    border-bottom: 3px solid transparent;
+    background-color: transparent;
+    color: #171b1f;
+    cursor: pointer;
+}
+
+.menu input:hover {
+    border-bottom-color: #9fb8af;
+}
+
+.menu input:disabled {
+    border-bottom-color: transparent;
+    color: #6b747b;
+    cursor: default;
+}
+
+.menu input.atual {
+    border-bottom-color: #1d6b57;
+    color: #1d6b57 !important;
+    font-weight: 600;
+}
+
+#logoff {
+    margin-left: auto;
+}
+
+#fundo {
+    min-height: 480px;
+    background: #0b0d0f url('../Imagem/Back.jpg') no-repeat center;
+    background-size: cover;
+    color: #ffffff;
+}
+
+.conteudo {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 52px 24px 60px;
+}
+
+#Complemento {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 28px 48px;
+    padding: 36px max(24px, calc((100% - 1192px) / 2)) 24px;
+    background-color: #2a3136;
+    color: #ffffff;
+    font-size: 15px;
+}
+
+.novidades h2 {
+    margin-bottom: 6px;
+}
+
+.envio {
+    display: flex;
+    gap: 8px;
+    width: 340px;
+    max-width: 100%;
+    margin-top: 10px;
+}
+
+.localizacao {
+    display: grid;
+    align-content: center;
+    gap: 14px;
+}
+
+.localizacao div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.localizacao img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
+
+#ImTel {
+    border-radius: 6px;
+    background-color: #ffffff;
+}
+
+.direitos {
+    width: 100%;
+    padding-top: 18px;
+    border-top: 1px solid #4a545b;
+    color: #cfd6da;
+    font-size: 14px;
+}
+
+@media (max-width: 700px) {
+    .topo {
+        padding: 12px 16px;
+    }
+
+    #Logo {
+        width: 170px;
+        height: 66px;
+    }
+
+    .menu {
+        padding: 0 4px;
+    }
+
+    #logoff {
+        margin-left: 0;
+    }
+
+    .conteudo {
+        padding: 32px 16px 40px;
+    }
+
+    #Complemento {
+        padding: 28px 16px 20px;
+    }
+}

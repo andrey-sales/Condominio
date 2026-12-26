@@ -1,0 +1,54 @@
+﻿.servicos {
+    display: grid;
+    grid-template-columns: 1fr 1.7fr;
+    gap: 52px;
+}
+
+.servicos .texto p {
+    font-size: 15px;
+}
+
+.cartoes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-content: center;
+    gap: 20px;
+}
+
+.cartao {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.cartao div {
+    height: 170px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    background-position: center;
+    background-size: cover;
+}
+
+#Tecno {
+    background-image: url('../Imagem/Seguranca.jpeg');
+}
+
+#controle {
+    background-image: url('../Imagem/Controle.jpeg');
+}
+
+#facilidade {
+    background-image: url('../Imagem/Facilidade.jpeg');
+}
+
+@media (max-width: 960px) {
+    .servicos {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+}
+
+@media (max-width: 700px) {
+    .cartoes {
+        grid-template-columns: 1fr;
+    }
+}
