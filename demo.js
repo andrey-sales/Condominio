@@ -21,7 +21,7 @@
 
     function etiqueta(texto, estilo, pai) {
         const span = criar("span", { textContent: texto }, pai);
-        Object.assign(span.style, estilo);
+        span.setAttribute("style", estilo);
         return span;
     }
 
@@ -92,7 +92,7 @@
                 el("pn122").replaceChildren();
                 [["entradas", "20px"], ["saidas", "240px"]].forEach(([chave, left]) =>
                     ler(chave, []).forEach((texto, i) =>
-                        etiqueta(texto, { position: "absolute", top: 300 + i * 100 + "px", left }, el("pn122"))));
+                        etiqueta(texto, `position:Absolute;top:${300 + i * 100}px;left:${left};`, el("pn122"))));
             };
             acoes.registrar = () => {
                 const nome = el("txtNoome").value;
@@ -123,8 +123,8 @@
                 if (queixas.length) criar("input", { type: "submit", id: "btExcluir", value: "Excluir", className: "botao claro" }, ferramentas);
                 const painel = criar("div", { id: "pn1" }, conteudo);
                 for (const queixa of queixas) {
-                    etiqueta(queixa.texto, { color: "Black", backgroundColor: "White" }, painel);
-                    etiqueta("Publicado em " + queixa.data, { color: "White" }, painel);
+                    etiqueta(queixa.texto, "color:Black;background-color:White;", painel);
+                    etiqueta("Publicado em " + queixa.data, "color:White;", painel);
                 }
             };
             acoes.btCriar = () => {
