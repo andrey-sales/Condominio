@@ -85,7 +85,6 @@
     <Content Include="Imagem\servidor.jpg" />
     <Content Include="Imagem\face.png" />
     <Content Include="Imagem\Back.jpg" />
-    <Content Include="Imagem\bolo.jpg" />
     <Content Include="Imagem\gmail.png" />
     <Content Include="Imagem\Logo.jpg" />
     <Content Include="Imagem\telefone.jpg" />
@@ -189,7 +188,6 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="packages.config" />
-    <None Include="ViewPage1.cshtml" />
     <None Include="Web.Debug.config">
       <DependentUpon>Web.config</DependentUpon>
     </None>
