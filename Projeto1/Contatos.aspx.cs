@@ -47,7 +47,7 @@ namespace Projeto1
             {
                 lbMs.Visible = true;
             }
-        } // Ok
+        }
 
         protected void btOK_Click(object sender, EventArgs e)
         {

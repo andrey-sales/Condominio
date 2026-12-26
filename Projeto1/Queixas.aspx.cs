@@ -13,7 +13,7 @@ namespace Projeto1
     {
         int ValorY;
         bool ex;
-        protected void Page_Load(object sender, EventArgs e)//OK
+        protected void Page_Load(object sender, EventArgs e)
         {
             ValorY = 400;
             ex= false;
@@ -56,30 +56,30 @@ namespace Projeto1
         protected void BtCadastro_Click(object sender, EventArgs e)
         {
             Response.Redirect("Cadastro.aspx");
-        }//OK
+        }
         protected void BtPainel_Click(object sender, EventArgs e)
         {
             Response.Redirect("Mural.aspx");
-        }//OK
+        }
         protected void Button4_Click(object sender, EventArgs e)
         {
 
-        }//OK
+        }
         protected void BtEntrada_Click(object sender, EventArgs e)
         {
             Response.Redirect("Entrada.aspx");
-        }//OK
+        }
         protected void BtConta_Click(object sender, EventArgs e)
         {
 
         }
-        protected void btVer_Click(object sender, EventArgs e) // botao visualizar
+        protected void btVer_Click(object sender, EventArgs e)
         {
             AtivarBt();
             verificar();
-            pn1.Visible = true; // ativa o painel
-            txtQ.Visible = false; // desativa a caixa de texto
-            btEnviar.Visible = false; // desativa o botao enviar
+            pn1.Visible = true;
+            txtQ.Visible = false;
+            btEnviar.Visible = false;
             Label[] l = new Label[BancoDeDados.Q.Count];
             Label[] horal = new Label[BancoDeDados.Q.Count];
             for (int i = 0; i < BancoDeDados.Q.Count; i++)
@@ -113,19 +113,19 @@ namespace Projeto1
                 }
             }
         }
-        protected void btCriar_Click(object sender, EventArgs e) // botao criar pressionar
+        protected void btCriar_Click(object sender, EventArgs e)
         {
-            txtQ.Visible = true; // ativa a caixa de texto
-            btEnviar.Visible = true; // ativa o botao enviar
-            pn1.Visible = false; // desativa o painel de reclamações
+            txtQ.Visible = true;
+            btEnviar.Visible = true;
+            pn1.Visible = false;
         }
-        protected void btEnviar_Click(object sender, EventArgs e) // botao enviar
+        protected void btEnviar_Click(object sender, EventArgs e)
         {
             if (txtQ.Text != "")
             {
-                BancoDeDados.SalvarQueixa(txtQ.Text); // adiciona o texto na lista de queixas do metedo bancodedados
-                btEnviar.Visible = false;//desativa o botao
-                txtQ.Visible = false;//desativa a caixa de texto
+                BancoDeDados.SalvarQueixa(txtQ.Text);
+                btEnviar.Visible = false;
+                txtQ.Visible = false;
                 verificar();
             }
         }

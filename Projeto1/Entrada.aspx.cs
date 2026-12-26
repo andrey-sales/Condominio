@@ -12,7 +12,7 @@ namespace Projeto1
         static List<String> lista1, lista2;
         int contador1, contador2;
         const int limite = 3;
-        protected void Page_Load(object sender, EventArgs e)//OK
+        protected void Page_Load(object sender, EventArgs e)
         {
             if(lista1==null && lista2==null)
             {
@@ -54,23 +54,23 @@ namespace Projeto1
                 RSaida[i].Style[HtmlTextWriterStyle.Left] = "240px";
                 pn122.Controls.Add(RSaida[i]);
             }
-        } // OK
+        }
         protected void BtHome_Click(object sender, EventArgs e)
         {
             Response.Redirect("Home2.aspx");
-        } //OK
+        }
         protected void BtCadastro_Click(object sender, EventArgs e)
         {
             Response.Redirect("Cadastro.aspx");
-        } // OK
+        }
         protected void BtPainel_Click(object sender, EventArgs e)
         {
             Response.Redirect("Mural.aspx");
-        } // OK
+        }
         protected void Button4_Click(object sender, EventArgs e)
         {
             Response.Redirect("Queixas.aspx");
-        } //OK
+        }
         protected void registrar_Click(object sender, EventArgs e)
         {
             if(txtNoome.Text!="")
@@ -115,7 +115,7 @@ namespace Projeto1
                 }
                 carregarEntradasSaidas();
             }
-        } // OK
+        }
         protected void btOK_Click(object sender, EventArgs e)
         {
             BancoDeDados.ELetter(txtLetter.Text);

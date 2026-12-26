@@ -63,7 +63,7 @@ namespace Projeto1
 
             HorarioChegada.Add(a);
         }
-        public static bool Logar(string a, string b) // login do admin
+        public static bool Logar(string a, string b)
         {
             if(a==LoginADM && b == SenhaADM)
             {
